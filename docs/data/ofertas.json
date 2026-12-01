@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T20:40:24+00:00",
+  "actualizado": "2026-12-01T01:01:32+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-11-27T20:40:19+00:00",
+      "fecha": "2026-12-01T01:01:27+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,138 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-11-27T20:40:19+00:00",
-      "obtenidas": 22,
-      "relevantes": 3,
-      "nuevas": 3
+      "fecha": "2026-12-01T01:01:27+00:00",
+      "obtenidas": 21,
+      "relevantes": 5,
+      "nuevas": 5
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-11-27T20:40:24+00:00",
+      "fecha": "2026-12-01T01:01:32+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 47,
+  "total": 52,
   "ofertas": [
+    {
+      "id": "6634be7d244ea5a4",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Subsidios de Transporte Escolar",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/educacion/2026-11/bogota-inicia-cuarto-ciclo-de-pagos-del-subsidio-de-transporte-escolar",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Bogotá destinó $ 6.172.930.400, con el propósito de apoyar la movilidad y permanencia de niñas, niños y jóvenes en el sistema educativo.. Bogotá inicia cuarto ciclo de pagos del Subsidio de Transporte Escolar | Bogota.gov.co 30 Noviembre Clima en Bogotá Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Cursos Atenea para IA Inicio Mi Ciudad Educación 2026 11 Secretaría de Educación de Bogotá anuncia pagos del cuarto ciclo de pagos del Subsidio de Transporte Escolar de 2026 Secretaría de Educación de Bogotá anuncia pagos del cuarto ciclo de pagos del Subsidio de…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-01T01:01:32+00:00"
+    },
+    {
+      "id": "54c5578e848976a0",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "La Unidad Móvil de la Agencia de Empleo llega a Bosa: Trabajo sí hay hasta el sábado 5…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-11/trabajo-si-hay-en-bogota-unidad-movil-de-empleo-llega-bosa",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "¿Estás buscando empleo? Asiste con tu hoja de vida y documento de identidad hasta el 5 de diciembre. Aquí más detalles. Trabajo si hay en Bogota unidad móvil de empleo llega a Bosa | Bogota.gov.co 30 Noviembre Clima en Bogotá Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Cursos Atenea para IA Inicio Mi Ciudad Desarrollo Económico 2026 11 La Unidad Móvil de la Agencia de Empleo llega a Bosa: Trabajo sí hay hasta el sábado 5 diciembre La Unidad Móvil de la Agencia de Empleo llega a Bosa: Trabajo sí hay hasta el sábado 5 diciembre La Unidad Móvil de la Agencia de…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-01T01:01:32+00:00"
+    },
+    {
+      "id": "f7d0c7e8d7c8989b",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Becas, cursos gratis y apoyos de financiación: consulta las convocatorias del Boletín de...",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/internacional/2026-11/becas-cursos-y-apoyos-boletin-oferta-internacional-de-bogota-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Revisa las convocatorias que reúne el Boletín de Oferta Internacional de Bogotá para estudiar en el exterior con becas, apoyos y cursos.. Becas, cursos y apoyos Boletín Oferta Internacional de Bogotá 2026 | Bogota.gov.co 30 Noviembre Clima en Bogotá Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Cursos Atenea para IA Inicio Internacional 2026 11 Becas, cursos gratis y apoyos de financiación: consulta las convocatorias del Boletín de Oferta Internacional de Bogotá Becas, cursos gratis y apoyos de financiación: consulta las convocatorias del Boletín de Oferta…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-01T01:01:32+00:00"
+    },
+    {
+      "id": "1bb4f38d2785e0d3",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "En Bogotá hay 2.792 oportunidades laborales del 30 de noviembre al 5 de diciembre",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-11/trabajo-si-hay-en-bogota-oportunidades-laborales-hasta-5-de-diciembre",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Hay oportunidades para personas sin experiencia, jóvenes, mujeres, mayores de 50 años y personas con discapacidad, entre otros perfiles.. Trabajo si hay en Bogotá oportunidades laborales hasta 5 de diciembre | Bogota.gov.co 30 Noviembre Clima en Bogotá Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Cursos Atenea para IA Inicio Mi Ciudad Desarrollo Económico 2026 11 En Bogotá hay 2.792 oportunidades laborales del 30 de noviembre al 5 de diciembre En Bogotá hay 2.792 oportunidades laborales del 30 de noviembre al 5 de diciembre En Bogotá hay 2.792 oportunidades…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 12,
+          "rol": null,
+          "coincidencias": [
+            "sin experiencia"
+          ],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-01T01:01:32+00:00"
+    },
+    {
+      "id": "c829b95d8afbd9af",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Se anunció una nueva convocatoria con 100 oportunidades adicionales para quienes viven en la capital. ¡Conoce los detalles!",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-11/bogota-en-el-congreso-de-la-bogotaneidad-2026-se-entregaron-100-becas",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Se anunció una nueva convocatoria con 100 oportunidades adicionales para quienes viven en la capital. ¡Conoce los detalles!. Bogotá en el Congreso de la Bogotaneidad 2026 se entregaron 100 becas | Bogota.gov.co 30 Noviembre Clima en Bogotá Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Cursos Atenea para IA Inicio Mi Ciudad Gobierno 2026 11 En el Congreso de la Bogotaneidad se entregaron 100 becas y se anunciaron 100 nuevas oportunidades En el Congreso de la Bogotaneidad se entregaron 100 becas y se anunciaron 100 nuevas oportunidades En el Congreso de la…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-01T01:01:32+00:00"
+    },
     {
       "id": "33832d1926d57ce9",
       "fuente": "paginas_oficiales",
