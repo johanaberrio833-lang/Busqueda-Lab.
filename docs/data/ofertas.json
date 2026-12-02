@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T01:01:32+00:00",
+  "actualizado": "2026-12-02T10:05:23+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-01T01:01:27+00:00",
+      "fecha": "2026-12-02T10:05:19+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,92 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-01T01:01:27+00:00",
-      "obtenidas": 21,
-      "relevantes": 5,
-      "nuevas": 5
+      "fecha": "2026-12-02T10:05:19+00:00",
+      "obtenidas": 22,
+      "relevantes": 4,
+      "nuevas": 3
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-01T01:01:32+00:00",
+      "fecha": "2026-12-02T10:05:23+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 52,
+  "total": 55,
   "ofertas": [
+    {
+      "id": "7effc25ce765f6bf",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Traslados en colegios",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/traslados-escolares-2027-en-colegios-de-bogota-del-1-al-3-de-diciembre",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La solicitud de traslado en colegios públicos de Bogotá debe realizarse a través de la página oficial de la Secretaría de Educación. ¡Sin intermediarios!. Traslados escolares 2027 en colegios de Bogotá del 1 al 3 de diciembre | Bogota.gov.co 2 Diciembre Clima en Bogotá Planes de Navidad gratis Traslados en colegios Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Inicio Mi Ciudad Educación 2026 12 Estudiantes antiguos de colegios oficiales de Bogotá podrán pedir traslado para 2027 del 1 al 3 de diciembre Estudiantes antiguos de colegios oficiales de Bogotá podrán…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-02T10:05:23+00:00"
+    },
+    {
+      "id": "f22da744d373c69c",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Conoce las convocatorias en el exterior que trae el Boletín de Oferta Internacional",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/servicios/oportunidades-y-apoyos/conoce-las-convocatorias-en-el-exterior-que-trae-el-boletin-de-oferta-internacional",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Conoce las convocatorias que trae el Boletín de Oferta Internacional | Bogota.gov.co 2 Diciembre Clima en Bogotá Planes de Navidad gratis Traslados en colegios Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Inicio Servicios Oportunidades, apoyos, estímulos y empleos de la Alcaldía de Bogotá Conoce las convocatorias en el exterior que trae el Boletín de Oferta Internacional Conoce las convocatorias en el exterior que trae el Boletín de Oferta Internacional Conoce las convocatorias en el exterior que trae el Boletín de Oferta Internacional 01 Diciembre Martes Al 27…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 21,
+          "rol": null,
+          "coincidencias": [
+            "cooperación internacional"
+          ],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-02T10:05:23+00:00"
+    },
+    {
+      "id": "42d0f12f2efae437",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Bosa tendrá la visita de la Unidad Móvil de Empleo ¡Preséntate y postúlate!",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/servicios/oportunidades-y-apoyos/bosa-tendra-la-visita-de-la-unidad-movil-de-empleo-presentate-y-postulate",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Bosa tendrá la visita de la Unidad Móvil de Empleo ¡Preséntate! | Bogota.gov.co 2 Diciembre Clima en Bogotá Planes de Navidad gratis Traslados en colegios Trabajo sí hay Estudia gratis con el SENA Subsidios de Transporte Escolar Inicio Servicios Oportunidades, apoyos, estímulos y empleos de la Alcaldía de Bogotá Bosa tendrá la visita de la Unidad Móvil de Empleo ¡Preséntate y postúlate! Bosa tendrá la visita de la Unidad Móvil de Empleo ¡Preséntate y postúlate! Bosa tendrá la visita de la Unidad Móvil de Empleo ¡Preséntate y postúlate! 30 Noviembre Lunes Al 05 Diciembre Sábado Publicado por…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-02T10:05:23+00:00"
+    },
     {
       "id": "6634be7d244ea5a4",
       "fuente": "paginas_oficiales",
@@ -125,7 +196,10 @@
           "modalidad": null
         }
       },
-      "fecha_detectada": "2026-12-01T01:01:32+00:00"
+      "fecha_detectada": "2026-12-01T01:01:32+00:00",
+      "tambien_en": [
+        "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-en-bogota-oportunidades-laborales-hasta-5-de-diciembre"
+      ]
     },
     {
       "id": "c829b95d8afbd9af",
