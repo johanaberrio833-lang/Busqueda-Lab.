@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T10:05:23+00:00",
+  "actualizado": "2026-12-03T14:27:52+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-02T10:05:19+00:00",
+      "fecha": "2026-12-03T14:27:48+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,90 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-02T10:05:19+00:00",
-      "obtenidas": 22,
-      "relevantes": 4,
+      "fecha": "2026-12-03T14:27:48+00:00",
+      "obtenidas": 21,
+      "relevantes": 3,
       "nuevas": 3
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-02T10:05:23+00:00",
+      "fecha": "2026-12-03T14:27:52+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 55,
+  "total": 58,
   "ofertas": [
+    {
+      "id": "f3b530648f76ede1",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pasajes gratis de TransMilenio",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/inicia-recarga-pasajes-gratis-de-transmilenio-diciembre-2026-en-bogota",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Más de 720.000 personas recibirán el beneficio en diciembre. Consulta cómo verificar si tienes pasajes asignados y activarlos en tu tarjeta TuLlave.. Inicia recarga Pasajes Gratis de TransMilenio diciembre 2026 en Bogotá | Bogota.gov.co 3 Diciembre Clima en Bogotá Planes de Navidad gratis Traslados en colegios Trabajo sí hay Pasajes gratis de TransMilenio Inicio Mi Ciudad Integración social 2026 12 Bogotá inicia última recarga de Pasajes Gratis de TransMilenio: accede a la recarga de diciembre de 2026 Bogotá inicia última recarga de Pasajes Gratis de TransMilenio: accede a la recarga de…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-03T14:27:52+00:00"
+    },
+    {
+      "id": "1de7eeb7a7362c4c",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Trabajo sí hay en Bogotá: 200 oportunidades laborales en dos ferias de empleo este jueves…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-en-bogota-dos-ferias-de-empleo-con-200-vacantes",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Conoce los perfiles disponibles, los requisitos y los puntos de atención para participar en los procesos de selección.. Trabajo sí hay en Bogotá dos ferias de empleo con 200 vacantes | Bogota.gov.co 3 Diciembre Clima en Bogotá Planes de Navidad gratis Traslados en colegios Trabajo sí hay Pasajes gratis de TransMilenio Inicio Mi Ciudad Desarrollo Económico 2026 12 Trabajo sí hay en Bogotá: 200 oportunidades laborales en dos ferias de empleo este jueves 3 de diciembre de 2026 Trabajo sí hay en Bogotá: 200 oportunidades laborales en dos ferias de empleo este jueves 3 de diciembre de 2026 Trabajo…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-03T14:27:52+00:00"
+    },
+    {
+      "id": "868dd892864adba8",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "¿Buscas trabajo? Más de 200 vacantes disponibles para trabajar en las obras de la Línea 1…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-en-bogota-200-vacantes-obras-del-metro-3-de-diciembre",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La feria virtual se realizará este jueves 3 de diciembre y ofrecerá oportunidades para oficiales de obra, soldadores, auxiliares y técnicos eléctricos.. Trabajo sí hay en Bogotá 200 vacantes obras del Metro 3 de diciembre | Bogota.gov.co 3 Diciembre Clima en Bogotá Planes de Navidad gratis Traslados en colegios Trabajo sí hay Pasajes gratis de TransMilenio Inicio Mi Ciudad Desarrollo Económico 2026 12 ¿Buscas trabajo? Más de 200 vacantes disponibles para trabajar en las obras de la Línea 1 del Metro este 3 de diciembre ¿Buscas trabajo? Más de 200 vacantes disponibles para trabajar en las…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-03T14:27:52+00:00"
+    },
     {
       "id": "7effc25ce765f6bf",
       "fuente": "paginas_oficiales",
