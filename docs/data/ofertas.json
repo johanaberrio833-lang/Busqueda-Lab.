@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T20:18:06+00:00",
+  "actualizado": "2026-12-05T19:51:49+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-04T20:18:01+00:00",
+      "fecha": "2026-12-05T19:51:47+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,44 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-04T20:18:01+00:00",
+      "fecha": "2026-12-05T19:51:47+00:00",
       "obtenidas": 22,
-      "relevantes": 3,
+      "relevantes": 1,
       "nuevas": 1
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-04T20:18:06+00:00",
+      "fecha": "2026-12-05T19:51:49+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 59,
+  "total": 60,
   "ofertas": [
+    {
+      "id": "5beba5ffc763b2d6",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pico y placa en Bogotá 'Día de Velitas'",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/pico-y-placa-bogota-dia-de-las-velitas-7-y-8-de-diciembre-de-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Conoce cómo opera la medida para vehículos particulares, taxis, transporte especial y carga para el lunes 7 y martes 8 de diciembre.. Pico y placa Bogotá Día de Las Velitas 7 y 8 de diciembre de 2026 | Bogota.gov.co 5 Diciembre Clima en Bogotá Planes de Navidad gratis Pico y placa en Bogotá 'Día de Velitas' Lotería de Bogotá Pasajes gratis de TransMilenio Inicio Mi Ciudad Movilidad 2026 12 Así funciona la medida de pico y placa el 'Día de las Velitas' 7 y 8 de diciembre en Bogotá ¡Programa tus recorridos! Así funciona la medida de pico y placa el 'Día de las Velitas' 7 y 8 de diciembre en…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-05T19:51:49+00:00"
+    },
     {
       "id": "038d9c6c54ab92a3",
       "fuente": "paginas_oficiales",
