@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T19:51:42+00:00",
+  "actualizado": "2026-12-08T01:15:38+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-06T19:51:37+00:00",
+      "fecha": "2026-12-08T01:15:34+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,67 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-06T19:51:37+00:00",
-      "obtenidas": 21,
-      "relevantes": 1,
-      "nuevas": 1
+      "fecha": "2026-12-08T01:15:34+00:00",
+      "obtenidas": 20,
+      "relevantes": 2,
+      "nuevas": 2
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-06T19:51:42+00:00",
+      "fecha": "2026-12-08T01:15:38+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 61,
+  "total": 63,
   "ofertas": [
+    {
+      "id": "9c9966ed5de1966f",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Sitios para ver alumbrados navideños",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/alumbrados-navideno-en-bogota-2026-parque-nacional-y-parque-alcala",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Además, Bogotá durante 16 días tiene de más de 800 actividades, con espectáculos de gran formato, música, danza, teatro y experiencias familiares.. Alumbrados navideño en Bogotá 2026 Parque Nacional y parque Alcalá | Bogota.gov.co 7 Diciembre Clima en Bogotá Planes de Navidad gratis Sitios para ver alumbrados navideños Pasajes gratis de TransMilenio Trabajo sí hay Inicio Mi Ciudad Cultura, Recreación y Deporte 2026 12 Disfruta los alumbrados navideños en el Parque Nacional y parque Alcalá en Bogotá durante diciembre ¡Entrada gratis! Disfruta los alumbrados navideños en el Parque Nacional y…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-08T01:15:38+00:00"
+    },
+    {
+      "id": "06c72d091bf9fa33",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de...",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Revisa las cinco alternativas que incluyen becas de hasta el 100 % de la matrícula, financiación de hasta USD 200.000, premios económicos y acompañamiento.. Becas y apoyos Boletín Oferta Internacional de Bogotá diciembre 2026 | Bogota.gov.co 7 Diciembre Clima en Bogotá Planes de Navidad gratis Sitios para ver alumbrados navideños Pasajes gratis de TransMilenio Trabajo sí hay Inicio Internacional 2026 12 Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá Consulta las becas apoyos de financiación: hay cinco convocatorias con el…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-08T01:15:38+00:00"
+    },
     {
       "id": "fd4404c52697bb5e",
       "fuente": "paginas_oficiales",
