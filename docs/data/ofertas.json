@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:15:38+00:00",
+  "actualizado": "2026-12-10T02:23:32+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-08T01:15:34+00:00",
+      "fecha": "2026-12-10T02:23:29+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,94 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-08T01:15:34+00:00",
+      "fecha": "2026-12-10T02:23:29+00:00",
       "obtenidas": 20,
-      "relevantes": 2,
-      "nuevas": 2
+      "relevantes": 3,
+      "nuevas": 3
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-08T01:15:38+00:00",
+      "fecha": "2026-12-10T02:23:32+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 63,
+  "total": 66,
   "ofertas": [
+    {
+      "id": "25151b356a945c5a",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Ciclovía Nocturna 10 de diciembre",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/asiste-la-ciclovia-nocturna-en-bogota-jueves-10-de-diciembre-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La edición 50 de la Ciclovía Nocturna se realizará entre las 6:00 p. m. y la medianoche, con 11 corredores disponibles en el norte, centro y sur de Bogotá.. Asiste a la Ciclovía Nocturna en Bogotá jueves 10 de diciembre 2026 | Bogota.gov.co 9 Diciembre Clima en Bogotá Planes de Navidad gratis Ciclovía Nocturna 10 de diciembre Sitios para ver alumbrados navideños Trabajo sí hay Inicio Mi Ciudad Cultura, Recreación y Deporte 2026 12 Este jueves 10 de diciembre hay Ciclovía Nocturna en Bogotá: revisa los horarios, tramos habilitados y actividades Este jueves 10 de diciembre hay Ciclovía Nocturna…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-10T02:23:32+00:00"
+    },
+    {
+      "id": "c3cad96b815290db",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "¡Bogotá ofrece 300 oportunidades de empleo para auxiliares de carga y personal de…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-300-vacantes-de-empleo-en-bogota-este-10-de-diciembre",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Este jueves 10 de diciembre se realizarán dos jornadas de empleo en Chapinero y Fontibón, con vacantes para personas con básica primaria y bachillerato.. Trabajo si hay 300 vacantes de empleo en Bogotá este 10 de diciembre | Bogota.gov.co 9 Diciembre Clima en Bogotá Planes de Navidad gratis Ciclovía Nocturna 10 de diciembre Sitios para ver alumbrados navideños Trabajo sí hay Inicio Mi Ciudad Desarrollo Económico 2026 12 ¡Bogotá ofrece 300 oportunidades de empleo para auxiliares de carga y personal de seguridad! ¡Bogotá ofrece 300 oportunidades de empleo para auxiliares de carga y personal de…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 12,
+          "rol": null,
+          "coincidencias": [
+            "sin experiencia"
+          ],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-10T02:23:32+00:00"
+    },
+    {
+      "id": "e1214198f5e00c93",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Bogotá ofrece 2.512 vacantes laborales para terminar 2026 con empleo",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-en-bogota-2512-oportunidades-laborales",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La oferta incluye oportunidades para jóvenes, mujeres, mayores de 50 años, personas sin experiencia y personas con discapacidad.. Trabajo sí hay en Bogotá 2512 oportunidades laborales | Bogota.gov.co 9 Diciembre Clima en Bogotá Planes de Navidad gratis Ciclovía Nocturna 10 de diciembre Sitios para ver alumbrados navideños Trabajo sí hay Inicio Mi Ciudad Desarrollo Económico 2026 12 Bogotá ofrece 2.512 vacantes laborales para terminar 2026 con empleo Bogotá ofrece 2.512 vacantes laborales para terminar 2026 con empleo Bogotá ofrece 2.512 vacantes laborales para terminar 2026 con empleo…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 12,
+          "rol": null,
+          "coincidencias": [
+            "sin experiencia"
+          ],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-10T02:23:32+00:00"
+    },
     {
       "id": "9c9966ed5de1966f",
       "fuente": "paginas_oficiales",
