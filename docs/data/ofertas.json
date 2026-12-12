@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T02:23:32+00:00",
+  "actualizado": "2026-12-12T05:05:27+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-10T02:23:29+00:00",
+      "fecha": "2026-12-12T05:05:22+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,46 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-10T02:23:29+00:00",
-      "obtenidas": 20,
-      "relevantes": 3,
-      "nuevas": 3
+      "fecha": "2026-12-12T05:05:22+00:00",
+      "obtenidas": 21,
+      "relevantes": 2,
+      "nuevas": 1
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-10T02:23:32+00:00",
+      "fecha": "2026-12-12T05:05:27+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 66,
+  "total": 67,
   "ofertas": [
+    {
+      "id": "46427824af7247ce",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Planes de Navidad gratis en Usaquén",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Del 11 al 23 de diciembre, la Administración distrital te invita a disfrutar de una amplia agenda navideña en su red de escenarios culturales.. Planes gratis Navidad parques Villa Aranjuez y Alcalá Usaquén Bogotá | Bogota.gov.co 12 Diciembre Clima en Bogotá Planes de Navidad gratis en Usaquén Sitios para ver alumbrados navideños Lotería de Bogotá Trabajo sí hay Inicio ¿Qué hacer? cultura 2026 12 Con música y espectáculos culturales, 'Navidad es Cultura' se toma los parques Villa Aranjuez y Alcalá de Usaquén Con música y espectáculos culturales, 'Navidad es Cultura' se toma los parques Villa…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 12,
+          "rol": null,
+          "coincidencias": [
+            "participación ciudadana"
+          ],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-12T05:05:27+00:00"
+    },
     {
       "id": "25151b356a945c5a",
       "fuente": "paginas_oficiales",
@@ -530,7 +555,8 @@
       },
       "fecha_detectada": "2026-11-27T20:40:24+00:00",
       "tambien_en": [
-        "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-3-de-diciembre-de-2026"
+        "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-3-de-diciembre-de-2026",
+        "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-10-de-diciembre-de-2026"
       ]
     },
     {
