@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T05:05:27+00:00",
+  "actualizado": "2026-12-14T03:14:17+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-12T05:05:22+00:00",
+      "fecha": "2026-12-14T03:14:12+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,92 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-12T05:05:22+00:00",
+      "fecha": "2026-12-14T03:14:12+00:00",
       "obtenidas": 21,
-      "relevantes": 2,
-      "nuevas": 1
+      "relevantes": 3,
+      "nuevas": 3
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-12T05:05:27+00:00",
+      "fecha": "2026-12-14T03:14:17+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 67,
+  "total": 70,
   "ofertas": [
+    {
+      "id": "dfac775d5e763756",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Planes de Navidad gratis",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/programacion-de-navidad-2026-en-la-plaza-de-bolivar-de-bogota",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Del 7 al 23 de diciembre Bogotá se transforma en un escenario mágico que celebra la diversidad con luces, arte, música y espectáculos de talla mundial.. Programación de Navidad 2026 en la Plaza de Bolívar de Bogotá | Bogota.gov.co 13 Diciembre Clima en Bogotá Planes de Navidad gratis Sitios para ver alumbrados navideños Lesionados con pólvora en Bogotá Trabajo sí hay Inicio ¿Qué hacer? cultura 2026 12 'Navidad Es Cultura 2026' trae 'Imaginaria' a la Plaza de Bolívar ¡Asiste gratis del 12 al 23 de diciembre! 'Navidad Es Cultura 2026' trae 'Imaginaria' a la Plaza de Bolívar ¡Asiste gratis del…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 12,
+          "rol": null,
+          "coincidencias": [
+            "participación ciudadana"
+          ],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-14T03:14:17+00:00"
+    },
+    {
+      "id": "b06005b1032e8d3f",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Lesionados con pólvora en Bogotá",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/salud/2026-12/balance-lesionados-con-polvora-en-bogota-con-corte-al-12-de-diciembre",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Bogotá lamenta este balance y reitera el llamado a no comprar, almacenar ni manipular pólvora.. Balance lesionados con pólvora en Bogotá con corte al 12 de diciembre | Bogota.gov.co 13 Diciembre Clima en Bogotá Planes de Navidad gratis Sitios para ver alumbrados navideños Lesionados con pólvora en Bogotá Trabajo sí hay Inicio Mi Ciudad Salud 2026 12 Sube a 78 los lesionados con pólvora en Bogotá con corte al 12 de diciembre ¡Nuevo reporte! Sube a 78 los lesionados con pólvora en Bogotá con corte al 12 de diciembre ¡Nuevo reporte! Sube a 78 los lesionados con pólvora en Bogotá con corte al 12…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-14T03:14:17+00:00"
+    },
+    {
+      "id": "0893e93d99b1ada7",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Últimos días para postularse en la convocatoria Talento Capital Formación 10.1",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/ultimos-dias-para-participar-en-talento-capital-formacion-de-atenea",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Se ofrecerán 500 cupos de formación sin costo, en modalidad virtual, con énfasis en inteligencia artificial aplicada al sector servicios.. Últimos días para participar en Talento Capital Formación de Atenea | Bogota.gov.co 13 Diciembre Clima en Bogotá Planes de Navidad gratis Sitios para ver alumbrados navideños Lesionados con pólvora en Bogotá Trabajo sí hay Inicio Mi Ciudad Educación 2026 12 Últimos días para postularse en la convocatoria Talento Capital Formación 10.1 Últimos días para postularse en la convocatoria Talento Capital Formación 10.1 Últimos días para postularse en la…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-14T03:14:17+00:00"
+    },
     {
       "id": "46427824af7247ce",
       "fuente": "paginas_oficiales",
