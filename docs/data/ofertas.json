@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T03:30:28+00:00",
+  "actualizado": "2026-12-16T20:46:24+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-15T03:30:24+00:00",
+      "fecha": "2026-12-16T20:46:14+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,44 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-15T03:30:24+00:00",
+      "fecha": "2026-12-16T20:46:14+00:00",
       "obtenidas": 19,
-      "relevantes": 2,
-      "nuevas": 2
+      "relevantes": 1,
+      "nuevas": 1
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-15T03:30:28+00:00",
+      "fecha": "2026-12-16T20:46:24+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 72,
+  "total": 73,
   "ofertas": [
+    {
+      "id": "8a2c659691902f7e",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Rutas caravanas navideñas del Acueducto",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/habitat/2026-12/conoce-las-rutas-de-navidad-de-caravana-del-acueducto-de-bogota-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Renacua, la emblemática rana del Acueducto de Bogotá, y los Guardianes del Agua visitarán distintos barrios de Bogotá y Gachancipá.. Conoce las rutas de Navidad de caravana del Acueducto de Bogotá 2026 | Bogota.gov.co 16 Diciembre Clima en Bogotá Planes de Navidad gratis Trabajo sí hay Rutas caravanas navideñas del Acueducto Sitios para ver alumbrados navideños Inicio Mi Ciudad Hábitat 2026 12 Conoce los tramos y vías: así será el recorrido de las siete rutas navideñas de la caravana del Acueducto de Bogotá Conoce los tramos y vías: así será el recorrido de las siete rutas navideñas de la…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-16T20:46:24+00:00"
+    },
     {
       "id": "132d9a91cdb893d5",
       "fuente": "paginas_oficiales",
