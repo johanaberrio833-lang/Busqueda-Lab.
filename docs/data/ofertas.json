@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T17:38:27+00:00",
+  "actualizado": "2026-12-21T20:47:43+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-17T17:38:23+00:00",
+      "fecha": "2026-12-21T20:47:38+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,90 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-17T17:38:23+00:00",
+      "fecha": "2026-12-21T20:47:38+00:00",
       "obtenidas": 19,
-      "relevantes": 1,
-      "nuevas": 1
+      "relevantes": 4,
+      "nuevas": 3
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-17T17:38:27+00:00",
+      "fecha": "2026-12-21T20:47:43+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 74,
+  "total": 77,
   "ofertas": [
+    {
+      "id": "0c878882698155c0",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Hoy 21 de diciembre último día de Alivios Tributarios",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/21-de-diciembre-2026-ultimo-dia-de-alivios-tributarios-en-bogota",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Hoy 21 de diciembre es el último día para obtener una reducción del 60 % en intereses y sanciones de obligaciones pendientes con el Distrito.. 21 de diciembre 2026 último día de Alivios Tributarios en Bogotá | Bogota.gov.co 21 Diciembre Clima en Bogotá Trabajo sí hay Rutas TransMilenio carrera 68 Hoy 21 de diciembre último día de Alivios Tributarios Planes de Navidad gratis Lotería de Bogotá Inicio Mi Ciudad Hacienda 2026 12 ¡Pilas! Hoy lunes 21 vence el plazo para acceder a los Alivios 2026 y ponerse al día con Hacienda en Bogotá ¡Pilas! Hoy lunes 21 vence el plazo para acceder a los Alivios…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-21T20:47:43+00:00"
+    },
+    {
+      "id": "c04ebfbd9d221ad4",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "La Unidad Móvil Agencia de Empleo llega al barrio 20 de Julio: trabajo sí hay hasta el…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-bogota-en-barrio-20-de-julio-hasta-24-de-diciembre-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "¿Vives en el suroriente de Bogotá y estás buscando empleo? Asiste con hoja de vida y documento de identidad hasta el 24 de diciembre. Aquí detalles.. Trabajo sí hay Bogotá en barrio 20 de Julio hasta 24 de diciembre 2026 | Bogota.gov.co 21 Diciembre Clima en Bogotá Trabajo sí hay Rutas TransMilenio carrera 68 Hoy 21 de diciembre último día de Alivios Tributarios Planes de Navidad gratis Lotería de Bogotá Inicio Mi Ciudad Desarrollo Económico 2026 12 La Unidad Móvil Agencia de Empleo llega al barrio 20 de Julio: trabajo sí hay hasta el jueves 24 de diciembre La Unidad Móvil Agencia de Empleo…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-21T20:47:43+00:00"
+    },
+    {
+      "id": "698bd71457cac1c9",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "¡Hay 100 oportunidades de empleo en Bogotá! Conoce los requisitos y participa este 22 de...",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-en-bogota-100-oportunidades-de-empleo-22-de-diciembre",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La convocatoria está dirigida a bachilleres, técnicos y tecnólogos con mínimo tres meses de experiencia laboral.. Trabajo sí hay en Bogotá 100 oportunidades de empleo 22 de diciembre | Bogota.gov.co 21 Diciembre Clima en Bogotá Trabajo sí hay Rutas TransMilenio carrera 68 Hoy 21 de diciembre último día de Alivios Tributarios Planes de Navidad gratis Lotería de Bogotá Inicio Mi Ciudad Desarrollo Económico 2026 12 ¡Hay 100 oportunidades de empleo en Bogotá! Conoce los requisitos y participa este 22 de diciembre de 2026 ¡Hay 100 oportunidades de empleo en Bogotá! Conoce los requisitos y…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-21T20:47:43+00:00"
+    },
     {
       "id": "b05af7ac8bac0ce4",
       "fuente": "paginas_oficiales",
@@ -721,7 +790,8 @@
       "fecha_detectada": "2026-11-27T20:40:24+00:00",
       "tambien_en": [
         "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-3-de-diciembre-de-2026",
-        "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-10-de-diciembre-de-2026"
+        "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-10-de-diciembre-de-2026",
+        "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-loteria-de-bogota-y-loteria-de-medellin-sorteo-extra-2026"
       ]
     },
     {
