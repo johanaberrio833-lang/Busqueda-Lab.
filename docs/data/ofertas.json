@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T18:38:56+00:00",
+  "actualizado": "2026-12-24T18:17:52+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-23T18:38:53+00:00",
+      "fecha": "2026-12-24T18:17:46+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,113 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-23T18:38:53+00:00",
+      "fecha": "2026-12-24T18:17:46+00:00",
       "obtenidas": 19,
-      "relevantes": 1,
-      "nuevas": 1
+      "relevantes": 4,
+      "nuevas": 4
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-23T18:38:56+00:00",
+      "fecha": "2026-12-24T18:17:52+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 78,
+  "total": 82,
   "ofertas": [
+    {
+      "id": "b3b5c5f7c3acd1f2",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pico y placa en Bogotá 24 de diciembre",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/como-es-el-pico-y-placa-en-bogota-el-jueves-24-de-diciembre-de-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Ten en cuenta los horarios de la medida para vehículos particulares, taxis y vehículos especiales. ¡Agéndate y evita sanciones!. Cómo es el pico y placa en Bogotá el jueves 24 de diciembre de 2026 | Bogota.gov.co 24 Diciembre Clima en Bogotá Trabajo sí hay Pico y placa en Bogotá 24 de diciembre Rutas TransMilenio carrera 68 Pilas con el licor en Navidad Inicio Mi Ciudad Movilidad 2026 12 Pico y placa en Bogotá para hoy jueves 24 de diciembre del 2026 ¡Te contamos! Pico y placa en Bogotá para hoy jueves 24 de diciembre del 2026 ¡Te contamos! Pico y placa en Bogotá para hoy jueves 24 de…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-24T18:17:52+00:00"
+    },
+    {
+      "id": "1a7a2fac420ef774",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pilas con el licor en Navidad",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/como-identificar-licor-adulterado-en-bogota-celebra-sin-riesgos-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "El consumo de licor adulterado puede provocar intoxicaciones graves, daños irreversibles en la salud, pérdida de la visión e incluso la muerte.. Cómo identificar licor adulterado en Bogotá Celebra sin riesgos 2026 | Bogota.gov.co 24 Diciembre Clima en Bogotá Trabajo sí hay Pico y placa en Bogotá 24 de diciembre Rutas TransMilenio carrera 68 Pilas con el licor en Navidad Inicio Mi Ciudad Seguridad 2026 12 ¿Cómo identificar el licor adulterado en Bogotá? Consejos para celebrar Navidad y fin de año sin riesgos ni excesos ¿Cómo identificar el licor adulterado en Bogotá? Consejos para celebrar…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-24T18:17:52+00:00"
+    },
+    {
+      "id": "be5d47b41ca2230f",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "La convocatoria está dirigida a personas con formación musical y experiencia acreditada, según el manual de obligaciones de trabajadores oficiales.",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/filarmonica-de-bogota-busca-musico-de-orquesta-percusion-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La convocatoria está dirigida a personas con formación musical y experiencia acreditada, según el manual de obligaciones de trabajadores oficiales.. Filarmónica de Bogotá busca Músico de Orquesta - Percusión 2026 | Bogota.gov.co 24 Diciembre Clima en Bogotá Trabajo sí hay Pico y placa en Bogotá 24 de diciembre Rutas TransMilenio carrera 68 Pilas con el licor en Navidad Inicio Mi Ciudad Cultura, Recreación y Deporte 2026 12 ¿Eres percusionista? La Filarmónica de Bogotá te busca este 2026 ¿Eres percusionista? La Filarmónica de Bogotá te busca este 2026 ¿Eres percusionista? La Filarmónica de…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-24T18:17:52+00:00"
+    },
+    {
+      "id": "b34a13828a2cbafe",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "La Filarmónica de Bogotá busca Jefe de Grupo Trompeta ¡Inscríbete!",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/oferta-de-empleo-filarmonica-de-bogota-busca-jefe-de-grupo-trompeta",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "La convocatoria está dirigida a personas con formación musical y experiencia acreditada, según el manual de obligaciones de trabajadores oficiales.. Oferta de empleo Filarmónica de Bogotá busca Jefe de Grupo Trompeta | Bogota.gov.co 24 Diciembre Clima en Bogotá Trabajo sí hay Pico y placa en Bogotá 24 de diciembre Rutas TransMilenio carrera 68 Pilas con el licor en Navidad Inicio Mi Ciudad Cultura, Recreación y Deporte 2026 12 La Filarmónica de Bogotá busca Jefe de Grupo Trompeta ¡Inscríbete! La Filarmónica de Bogotá busca Jefe de Grupo Trompeta ¡Inscríbete! La Filarmónica de Bogotá busca…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-24T18:17:52+00:00"
+    },
     {
       "id": "5ea22d375669ddb7",
       "fuente": "paginas_oficiales",
