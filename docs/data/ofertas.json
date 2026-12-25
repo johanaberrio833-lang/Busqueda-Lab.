@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T18:17:52+00:00",
+  "actualizado": "2026-12-25T18:19:03+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-24T18:17:46+00:00",
+      "fecha": "2026-12-25T18:18:59+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,90 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-24T18:17:46+00:00",
+      "fecha": "2026-12-25T18:18:59+00:00",
       "obtenidas": 19,
-      "relevantes": 4,
-      "nuevas": 4
+      "relevantes": 3,
+      "nuevas": 3
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-24T18:17:52+00:00",
+      "fecha": "2026-12-25T18:19:03+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 82,
+  "total": 85,
   "ofertas": [
+    {
+      "id": "14985bf0c70a9b4d",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Resultados Lotería de Bogotá",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/resultados-del-sorteo-loteria-de-bogota-jueves-24-de-diciembre-de-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Los premios están distribuidos en un gran premio mayor, pagos por aproximaciones y más premios millonarios que te permitirán hacer realidad tus sueños.. Resultados del sorteo Lotería de Bogotá jueves 24 de diciembre de 2026 | Bogota.gov.co 25 Diciembre Clima en Bogotá Trabajo sí hay Resultados Lotería de Bogotá Pico y placa en Bogotá fin de año Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Hacienda 2026 12 Revisa aquí los resultados del sorteo de Navidad de la Lotería de Bogotá: jueves 24 de diciembre de 2026 Revisa aquí los resultados del sorteo de Navidad de la Lotería de Bogotá…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-25T18:19:03+00:00"
+    },
+    {
+      "id": "e30024c6862d398f",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pico y placa en Bogotá fin de año",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/pico-y-placa-bogota-vehiculos-particulares-1-31-de-diciembre-de-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Te presentamos el calendario definido por la Secretaría de Movilidad para los vehículos particulares durante diciembre de 2026.. Pico y placa Bogotá vehículos particulares 1 a 31 de diciembre de 2026 | Bogota.gov.co 25 Diciembre Clima en Bogotá Trabajo sí hay Resultados Lotería de Bogotá Pico y placa en Bogotá fin de año Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Movilidad 2026 12 Calendario del pico y placa para vehículos particulares en Bogotá para diciembre de 2026 Calendario del pico y placa para vehículos particulares en Bogotá para diciembre de 2026 Calendario del pico y placa…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-25T18:19:03+00:00"
+    },
+    {
+      "id": "e2171127f49339c4",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pagos de Ingreso Mínimo Garantizado",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/iniciaron-pagos-de-diciembre-2026-ingreso-minimo-garantizado-en-bogota",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Las transferencias de este mes superan los $46.000 millones y están dirigidas a población en condición de pobreza y vulnerabilidad.. Iniciaron pagos de diciembre 2026 Ingreso Mínimo Garantizado en Bogotá | Bogota.gov.co 25 Diciembre Clima en Bogotá Trabajo sí hay Resultados Lotería de Bogotá Pico y placa en Bogotá fin de año Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Integración social 2026 12 En Bogotá iniciaron los pagos de diciembre de 2026 del programa Ingreso Mínimo Garantizado En Bogotá iniciaron los pagos de diciembre de 2026 del programa Ingreso Mínimo Garantizado En Bogotá…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-25T18:19:03+00:00"
+    },
     {
       "id": "b3b5c5f7c3acd1f2",
       "fuente": "paginas_oficiales",
