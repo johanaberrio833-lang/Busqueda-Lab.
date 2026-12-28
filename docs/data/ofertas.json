@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:18:10+00:00",
+  "actualizado": "2026-12-28T21:58:03+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-26T17:18:05+00:00",
+      "fecha": "2026-12-28T21:58:00+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,136 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-26T17:18:05+00:00",
+      "fecha": "2026-12-28T21:58:00+00:00",
       "obtenidas": 19,
-      "relevantes": 1,
-      "nuevas": 1
+      "relevantes": 5,
+      "nuevas": 5
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-26T17:18:10+00:00",
+      "fecha": "2026-12-28T21:58:03+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 86,
+  "total": 91,
   "ofertas": [
+    {
+      "id": "02a8152aefa3c239",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Pico y placa para fin de año",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/pico-y-placa-en-bogota-del-28-de-diciembre-de-2026-al-enero-3-de-2027",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Ten en cuenta los horarios de la medida para taxis, particulares y vehículos especiales que pueden circular durante esta semana en la ciudad.. Pico y placa en Bogotá del 28 de diciembre de 2026 al enero 3 de 2027 | Bogota.gov.co 28 Diciembre Clima en Bogotá Pico y placa para fin de año Trabajo sí hay Resultados Lotería de Bogotá Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Movilidad 2026 12 Conoce el pico y placa en Bogotá durante la semana del 28 de diciembre de 2026 al 3 de enero de 2027 ¡Prográmate! Conoce el pico y placa en Bogotá durante la semana del 28 de diciembre de 2026 al 3…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-28T21:58:03+00:00"
+    },
+    {
+      "id": "350b98c5f4fca63c",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Policía alerta sobre el ‘falso servicio’: delincuentes aprovechan las ofertas laborales…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/policia-alerta-falsas-ofertas-laborales-para-extorsionar-en-bogota",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "El llamado es hace un llamado a la ciudadanía para estar alerta frente a las falsas ofertas que circulan en redes sociales y plataformas digitales.. Policía alerta falsas ofertas laborales para extorsionar en Bogotá | Bogota.gov.co 28 Diciembre Clima en Bogotá Pico y placa para fin de año Trabajo sí hay Resultados Lotería de Bogotá Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Seguridad 2026 12 Policía alerta sobre el ‘falso servicio’: delincuentes aprovechan las ofertas laborales de fin de año para extorsionar Policía alerta sobre el ‘falso servicio’: delincuentes aprovechan las…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-28T21:58:03+00:00"
+    },
+    {
+      "id": "91d966784ae541fc",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "La Unidad Móvil de la Agencia de Empleo llega a Kennedy: Trabajo sí hay hasta el sábado…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-si-hay-en-bogota-unidad-movil-de-empleo-llega-kenndy",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "¿Estás buscando empleo? Asiste con tu hoja de vida y documento de identidad hasta el 31 de diciembre de 2026. Aquí más detalles. Trabajo sí hay en Bogotá Unidad Móvil de Empleo llega a Kenndy | Bogota.gov.co 28 Diciembre Clima en Bogotá Pico y placa para fin de año Trabajo sí hay Resultados Lotería de Bogotá Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Desarrollo Económico 2026 12 La Unidad Móvil de la Agencia de Empleo llega a Kennedy: Trabajo sí hay hasta el sábado 31 de diciembre La Unidad Móvil de la Agencia de Empleo llega a Kennedy: Trabajo sí hay hasta el sábado 31 de diciembre…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-28T21:58:03+00:00"
+    },
+    {
+      "id": "cb24f0c35883549e",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "¿Buscas trabajo en Bogotá? Postúlate a 100 vacantes en Feria de Empleo este martes 29 de…",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/trabajo-bogota-con-100-vacantes-en-feria-empleo-29-de-diciembre-2026",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Hay vacantes disponibles en sectores comerciales para bachilleres, técnicos o tecnólogos. ¡Revisa detalles y postúlate con tu hoja de vida actualizada!. Trabajo Bogotá con 100 vacantes en Feria Empleo 29 de diciembre 2026 | Bogota.gov.co 28 Diciembre Clima en Bogotá Pico y placa para fin de año Trabajo sí hay Resultados Lotería de Bogotá Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Desarrollo Económico 2026 12 ¿Buscas trabajo en Bogotá? Postúlate a 100 vacantes en Feria de Empleo este martes 29 de diciembre ¿Buscas trabajo en Bogotá? Postúlate a 100 vacantes en Feria de Empleo este…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-28T21:58:03+00:00"
+    },
+    {
+      "id": "6156e98ba37a8f02",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Portal de oportunidades",
+      "tipo": "convocatoria",
+      "titulo": "Revisa el Boletín de Oferta Internacional de Bogotá que trae seis convocatorias con becas...",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/internacional/2026-12/becas-y-premios-boletin-oferta-internacional-de-bogota-2026-y-2027",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Hay oportunidades en el exterior con becas, concursos y premios de hasta 100.000 dólares. Lleva tu talento a otro nivel.. Becas y premios Boletín Oferta Internacional de Bogotá 2026 y 2027 | Bogota.gov.co 28 Diciembre Clima en Bogotá Pico y placa para fin de año Trabajo sí hay Resultados Lotería de Bogotá Pagos de Ingreso Mínimo Garantizado Inicio Internacional 2026 12 Revisa el Boletín de Oferta Internacional de Bogotá que trae seis convocatorias con becas, premios y cursos ¡Postúlate! Revisa el Boletín de Oferta Internacional de Bogotá que trae seis convocatorias con becas, premios y cursos…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-28T21:58:03+00:00"
+    },
     {
       "id": "24f39cc2fe772f79",
       "fuente": "paginas_oficiales",
