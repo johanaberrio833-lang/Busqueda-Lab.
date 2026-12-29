@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T21:58:03+00:00",
+  "actualizado": "2026-12-29T19:37:22+00:00",
   "perfiles": [
     {
       "id": "contratacion-publica",
@@ -9,7 +9,7 @@
   "estado_fuentes": {
     "reliefweb": {
       "ok": false,
-      "fecha": "2026-12-28T21:58:00+00:00",
+      "fecha": "2026-12-29T19:37:14+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0,
@@ -18,21 +18,44 @@
     },
     "paginas_oficiales": {
       "ok": true,
-      "fecha": "2026-12-28T21:58:00+00:00",
+      "fecha": "2026-12-29T19:37:14+00:00",
       "obtenidas": 19,
-      "relevantes": 5,
-      "nuevas": 5
+      "relevantes": 1,
+      "nuevas": 1
     },
     "rss": {
       "ok": true,
-      "fecha": "2026-12-28T21:58:03+00:00",
+      "fecha": "2026-12-29T19:37:22+00:00",
       "obtenidas": 0,
       "relevantes": 0,
       "nuevas": 0
     }
   },
-  "total": 91,
+  "total": 92,
   "ofertas": [
+    {
+      "id": "9bcc199366daf1ef",
+      "fuente": "paginas_oficiales",
+      "fuente_detalle": "Alcaldía de Bogotá – Ofertas de empleo",
+      "tipo": "convocatoria",
+      "titulo": "Cupos en colegios de Bogotá",
+      "organizacion": "Alcaldía Mayor de Bogotá",
+      "ubicacion": "Bogotá, Colombia",
+      "url": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/bogota-puntos-de-atencion-para-novedades-matriculas-en-colegios-2027",
+      "fecha_publicacion": null,
+      "fecha_cierre": null,
+      "resumen": "Las atenciones sobre matrículas se realizarán de manera presencial del 4 al 9 de enero de 2027. Los padres o acudientes, deben solicitar cita previa.. Bogotá puntos de atención para novedades matrículas en colegios 2027 | Bogota.gov.co 29 Diciembre Clima en Bogotá Pico y placa para fin de año Trabajo sí hay Cupos en colegios de Bogotá Pagos de Ingreso Mínimo Garantizado Inicio Mi Ciudad Educación 2026 12 Bogotá habilitará puntos de atención para novedades de matrículas de colegios públicos 2027 ¡Agenda tu cita! Bogotá habilitará puntos de atención para novedades de matrículas de colegios…",
+      "afinidad": {
+        "contratacion-publica": {
+          "puntaje": 8,
+          "rol": null,
+          "coincidencias": [],
+          "penalizaciones": [],
+          "modalidad": null
+        }
+      },
+      "fecha_detectada": "2026-12-29T19:37:22+00:00"
+    },
     {
       "id": "02a8152aefa3c239",
       "fuente": "paginas_oficiales",
